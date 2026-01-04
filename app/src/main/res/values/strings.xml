@@ -1,0 +1,5 @@
+<resources>
+    <string name="error_message">Can\'t log in.</string>
+    <string name="app_name">Pizza Delivery</string>
+
+</resources>

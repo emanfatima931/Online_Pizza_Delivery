@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "434022619288",
+    "project_id": "onlinepizzadelivery-19222",
+    "storage_bucket": "onlinepizzadelivery-19222.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:434022619288:android:de0b197a992d1906ef98ed",
+        "android_client_info": {
+          "package_name": "com.example.onlinepizzadelivery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEEVYNZLMUzm6VNGUBbqDXNyqD6prhr88"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

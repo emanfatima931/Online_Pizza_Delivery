@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.pizzadeliverysystem">
+    <!-- Internet permission Firebase ke liye zaroori hai -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PizzaDelivery"
+        tools:targetApi="31">
+
+        <!-- Step 1: MainActivity ko LAUNCHER banayein -->
+        <!-- App ab is screen se shuru hogi -->
+        <activity
+            android:exported="true"
+            android:name=".ui.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Step 2: LoginActivity se LAUNCHER hata dein -->
+        <activity
+            android:exported="false"
+            android:name=".ui.LoginActivity" />
+
+        <!-- Registration Screen -->
+        <activity
+            android:exported="false"
+            android:name=".ui.RegisterActivity" />
+
+        <!-- Baaki tamam activities jese hain wese hi rahengi -->
+        <activity
+            android:exported="false"
+            android:name=".ui.MenuActivity" />
+
+
+
+        <activity
+            android:exported="false"
+            android:name=".ui.DealsActivity" />
+        <activity
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"
+            android:name=".ui.CartActivity" />
+        <activity
+            android:exported="false"
+            android:name=".ui.OrderDetailActivity" />
+
+    </application>
+</manifest>
